@@ -1,0 +1,10 @@
+logs/
+faults.jsonl
+.env
+__pycache__/
+.venv/
+*.dump
+*.zip
+results_before_recovery/
+!logs/
+!logs/faults.jsonl

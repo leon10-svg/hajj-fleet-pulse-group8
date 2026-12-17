@@ -1,0 +1,9 @@
+fault,injected_events,matched_rule,rejected_other_rule,observed_not_rejected,not_observed
+clock_skew,5,5,0,0,0
+duplicate,1544,1532,11,0,1
+gps_jump,316,298,6,10,2
+late,298,296,2,0,0
+null_field,294,293,0,0,1
+out_of_order,1514,1448,7,59,0
+unknown_bus,174,173,1,0,0
+zero_island,156,156,0,0,0

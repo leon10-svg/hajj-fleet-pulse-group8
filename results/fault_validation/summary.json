@@ -1,0 +1,13 @@
+{
+  "captured_rows": 153684,
+  "rejected_rows": 4581,
+  "same_rule_matched_rows": 4553,
+  "rejected_with_other_or_ambiguous_truth": 1,
+  "rejected_without_matching_logged_event": 27,
+  "ambiguous_candidate_rows": 20,
+  "run": 1,
+  "window_start_ms": 1797467758574,
+  "window_end_observed_ms": 1797470846152,
+  "truth_log": "logs/faults.jsonl",
+  "note": "Unmatched rejections are candidates for manual false-positive review, not proven false positives. Not-observed events may never have been emitted. Clock skew is bus-level; other rows can carry multiple faults. Delayed events need not actually be out of order. Dropout and route deviations are excluded."
+}

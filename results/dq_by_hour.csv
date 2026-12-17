@@ -1,0 +1,9 @@
+hour_utc,reason,rejected_count
+2026-12-17 00:00:00+00:00,duplicate_or_repeated_key,1532
+2026-12-17 00:00:00+00:00,impossible_jump,325
+2026-12-17 00:00:00+00:00,late_arrival,296
+2026-12-17 00:00:00+00:00,missing_field,298
+2026-12-17 00:00:00+00:00,out_of_order,1448
+2026-12-17 00:00:00+00:00,skewed_clock,349
+2026-12-17 00:00:00+00:00,unknown_bus,175
+2026-12-17 00:00:00+00:00,zero_zero_position,158

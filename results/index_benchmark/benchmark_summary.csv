@@ -1,0 +1,9 @@
+query,phase,median_ms,shared_read_blocks_median,shared_hit_blocks_median,plan_node_sample,index_name,index_build_ms,index_size_bytes
+A_bus_run_time,before,12.202,0,2445,Seq Scan,,,
+A_bus_run_time,after,0.039,0,6,Index Scan,idx_bench_bus_run_ts,98.89,6078464
+B_within_200m_gate,before,1012.642,0,301014,Index Scan + Seq Scan,,,
+B_within_200m_gate,after,7.857,0,5477,Index Scan,idx_bench_geom_utm_gist,314.178,6193152
+C_reports_speed_gt5,before,32.293,0,2445,Seq Scan,,,
+C_reports_speed_gt5,after,33.736,0,2445,Seq Scan,idx_bench_speed,175.459,3383296
+D_partial_speed_comparison,before,33.253,0,2445,Seq Scan,,,
+D_partial_speed_comparison,after,33.794,0,2445,Seq Scan,idx_bench_sp_gt5,140.518,1015808
